@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="alternate icon" href="assets/img/coracao-icone.png" type="image/png">
+  <title>Confirmação de Presença</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Fundo de partículas -->
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <h1 class="titulo-cha"> Casamento</h1>
+    <h2 class="subtitulo"><i class="fa-solid fa-heart"></i> Carla & Jeremias</h2>
+    <p class="descricao">Confirme sua presença preenchendo abaixo:</p>
+
+    <div class="form">
+      <div class="input-group">
+        <i class="fa-solid fa-user"></i>
+        <input id="nome" placeholder="Seu nome completo" />
+      </div>
+
+      <div class="input-group">
+        <i class="fa-solid fa-users"></i>
+        <textarea id="acompanhantes" placeholder="Nome dos acompanhantes (se houver)"></textarea>
+      </div>
+
+      <button onclick="confirmar()">
+        <i class="fa-solid fa-check"></i> Confirmar Presença
+      </button>
+    </div>
+
+    <!-- <div class="convite">
+      <img src="assets/img/convite.jpg" alt="Convite">
+    </div> -->
+  </div>
+
+  <!-- Biblioteca tsParticles -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
