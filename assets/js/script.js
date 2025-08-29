@@ -8,7 +8,7 @@
     }
 
     const script = document.createElement("script");
-    const url = `https://script.google.com/macros/s/AKfycbwcOA6qWIynp9nw32hMpX-3XIs09LvMmDinbW4cZ8R-syZurk9O5UrxWtIoSYIXslrSgg/exec?nome=${encodeURIComponent(nome)}&acompanhantes=${encodeURIComponent(acompanhantes)}&callback=redirecionar`;
+    const url = `https://script.google.com/macros/s/AKfycbxhv0ZV1twiA6S5PdHgXKXv_JgBoX8sOPbh5O3LKeckBuXZ7rJ3qp5aKpU6LfkwgahcuA/exec?nome=${encodeURIComponent(nome)}&acompanhantes=${encodeURIComponent(acompanhantes)}&callback=redirecionar`;
     script.src = url;
     document.body.appendChild(script);
   }
@@ -48,5 +48,6 @@ tsParticles.load("particles-js", {
       },
       detectRetina: true
     });
+
 
 
